@@ -1,0 +1,1 @@
+Channels allow you to keep discussions organized by grouping messages based on topics, teams, or projects. You can create separate channels for different departments, projects, or interests, making it easier to Navigate and Connect.
