@@ -21,7 +21,11 @@ Raven is a simple, open-source team messaging platform developed by The Commit C
 Raven is built using the Frappe Framework and utilizes several key technologies [github.com](https://github.com/The-Commit-Company/raven):
 * Backend: Python, Redis, MariaDB
 * Real-time Communication: Socket.io
-* Frontend: React  
+* Frontend: React    
+
+
+![image](https://github.com/user-attachments/assets/aae192ca-28cc-4bc4-a222-85e6a8b6b73c)
+
 
 ### Integration Capabilities
 Raven seamlessly integrates with various Frappe applications [thecommit.company](https://thecommit.company/products/raven), allowing teams to:
