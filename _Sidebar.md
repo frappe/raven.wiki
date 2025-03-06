@@ -16,4 +16,3 @@
 **UTILITY FUNCTIONS**
 * [SEARCH BAR](https://github.com/The-Commit-Company/raven/wiki/SEARCH-BAR)
 * [THEME SELECTION](https://github.com/The-Commit-Company/raven/wiki/THEME-SELECTION)
-* 
