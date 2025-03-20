@@ -1,5 +1,19 @@
 Workspaces in Raven are organizational units that allow teams to segment their communication and collaboration efforts. They serve as containers for related channels, messages, and team members, helping maintain clear boundaries between different projects or departments within your organization.
 
+Workspaces are like separate rooms in Raven where teams can organize their conversations and files. They help keep different topics and projects organized and easy to find.
+
+Finding Your Way Around
+* Look for the workspace explorer on the side of your screen
+* Click on any workspace to enter it
+* See which workspaces you're part of
+
+Working in Workspaces
+* Each workspace has its own channels (like chat rooms)
+* Some channels are public (anyone can join)
+* Others are private (you need permission)
+* You can share files and messages in each channel
+
+
 Workspaces help organizations organize their team communications effectively by:
 * Separating different projects or departments
 * Managing access control efficiently
@@ -11,3 +25,5 @@ Common workspace implementations include:
 * Project-based workspaces for temporary collaborations
 * Client-specific workspaces for external communication
 * Team-specific workspaces for daily operations
+
+
