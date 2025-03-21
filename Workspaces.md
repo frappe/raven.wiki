@@ -26,4 +26,23 @@ Common workspace implementations include:
 * Client-specific workspaces for external communication
 * Team-specific workspaces for daily operations
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+The workspace navigation system in Raven offers two primary interfaces for managing your workspace experience:
+Home Screen Access
+* Located in the leftmost panel of the interface
+* Provides immediate workspace toggling functionality
+* Enables rapid switching between active workspaces
+
+Settings Workspace Section
+* Comprehensive workspace management interface
+* Available administrative functions:
+1. Creation of new workspaces
+1. Management of existing workspaces
+1. Workspace departure options
+* Detailed workspace information display:
+1. Workspace classification
+1. Membership status
+1. Workspace description (when provided)
+
 
