@@ -18,3 +18,5 @@
 * [THEME SELECTION](https://github.com/The-Commit-Company/raven/wiki/THEME-SELECTION)
 
 [**WORKSPACES**](https://github.com/The-Commit-Company/raven/wiki/Workspaces)
+
+[USERS](https://github.com/The-Commit-Company/raven/wiki/Users)
