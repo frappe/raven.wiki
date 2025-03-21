@@ -14,6 +14,8 @@ Working in Workspaces
 * You can share files and messages in each channel
 
 
+
+
 Workspaces help organizations organize their team communications effectively by:
 * Separating different projects or departments
 * Managing access control efficiently
@@ -44,5 +46,7 @@ Settings Workspace Section
 1. Workspace classification
 1. Membership status
 1. Workspace description (when provided)
+
+This dual-interface approach ensures seamless workspace navigation while providing centralized management capabilities for optimal productivity.
 
 
