@@ -1,1 +1,1 @@
-[**HOME**](https://github.com/The-Commit-Company/raven/wiki)   
+[**Home**](https://github.com/The-Commit-Company/raven/wiki)   
