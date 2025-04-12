@@ -2,8 +2,7 @@ Welcome to the raven wiki!
 
 [www.ravenchat.ai](https://www.ravenchat.ai/)  
 
-
-Raven is a simple, open-source team messaging platform developed by The Commit Company [thecommit.company](https://thecommit.company/products/raven). Built specifically for the Frappe ecosystem, it provides essential collaboration features while maintaining a clean, straightforward approach to team communication.  
+Raven is a simple, open-source team messaging platform developed by [The Commit Company](https://thecommit.company/products/raven).
 
 ### Key Features
 * Channel-based organization (both public and private)
